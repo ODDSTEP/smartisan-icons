@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "releaseId": "20261227-50fa6f9e06d6",
+  "revision": "50fa6f9e06d6086f",
+  "revisionSeq": 1,
+  "mirror": "GHProxy",
+  "files": {
+    "catalog": {
+      "path": "icons/catalog.json",
+      "sha256": "88c879636e1c834d7edca28fcbe2db97d7cffffd33fe8ad637ebfeefbac9e3e1",
+      "bytes": 5288381
+    },
+    "index": {
+      "path": "icons/index.json",
+      "sha256": "19600feaf35bd734473b94776400a94c1be87135708fbd8e5ac45fcec1c5722c",
+      "bytes": 1047986
+    },
+    "variants": {
+      "path": "icons/variants.json",
+      "sha256": "6287d8b20692b319607567a1480cf3d9d8f5449ce1e99039631a48e01589bb50",
+      "bytes": 341771
+    },
+    "search_index": {
+      "path": "icons/search-index.json",
+      "sha256": "cce945c6e652e45aae37daf0107cbe69512ab98e3361d131d429a92dc3f67bc4",
+      "bytes": 3319238
+    }
+  }
+}
